@@ -163,7 +163,6 @@ PRODUCT_PACKAGES += \
     com.qti.sensor.mot_s5kjn1 \
     com.qti.sensor.mot_s5kjns \
     com.mot.node.c2d \
-    com.dsi.ant@1.0 \
     ese_weaver_thales \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@1.1-impl-qti \
