@@ -181,7 +181,6 @@ PRODUCT_PACKAGES += \
     libjc_weaver_transport_ctwo \
     libnativecospatchkernel-thales \
     libnativecosupdateapi-thales \
-    libqti_vndfwk_detect_vendor_ctwo \
     libqtivibratoreffect_ctwo \
     libqtivibratoreffectoffload_ctwo \
     libsoc_helper \

@@ -1043,32 +1043,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqti_vndfwk_detect_vendor_ctwo",
-    stem: "libqti_vndfwk_detect_vendor",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqti_vndfwk_detect_vendor.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqtivibratoreffect_ctwo",
     stem: "libqtivibratoreffect",
     owner: "motorola",
@@ -1724,7 +1698,7 @@ cc_prebuilt_binary {
                 "vendor.qti.hardware.bttpi-impl",
                 "vendor.qti.hardware.btconfigstore@1.0_ctwo",
                 "vendor.qti.hardware.btconfigstore@2.0_ctwo",
-                "libqti_vndfwk_detect_vendor_ctwo",
+                "libqti_vndfwk_detect_vendor",
                 "libc++",
                 "libc",
                 "libm",
