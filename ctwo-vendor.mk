@@ -176,8 +176,8 @@ PRODUCT_PACKAGES += \
     libbtnv \
     libextra-thales \
     libgf_hal \
-    libjc_keymint-thales \
-    libjc_keymint_transport-thales \
+    libjc_keymint-thales_ctwo \
+    libjc_keymint_transport-thales_ctwo \
     libjc_weaver_transport \
     libnativecospatchkernel-thales \
     libnativecosupdateapi-thales \

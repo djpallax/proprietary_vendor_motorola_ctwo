@@ -883,7 +883,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libjc_keymint-thales",
+    name: "libjc_keymint-thales_ctwo",
+    stem: "libjc_keymint-thales",
     owner: "motorola",
     strip: {
         none: true,
@@ -907,7 +908,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcrypto",
                 "libcutils",
-                "libjc_keymint_transport-thales",
+                "libjc_keymint_transport-thales_ctwo",
                 "libbinder_ndk",
                 "libc++",
                 "libc",
@@ -922,7 +923,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libjc_keymint_transport-thales",
+    name: "libjc_keymint_transport-thales_ctwo",
+    stem: "libjc_keymint_transport-thales",
     owner: "motorola",
     strip: {
         none: true,
@@ -1851,8 +1853,8 @@ cc_prebuilt_binary {
                 "libcppbor_external",
                 "libcrypto",
                 "libkeymaster_portable",
-                "libjc_keymint-thales",
-                "libjc_keymint_transport-thales",
+                "libjc_keymint-thales_ctwo",
+                "libjc_keymint_transport-thales_ctwo",
                 "liblog",
                 "libutils",
                 "android.se.omapi-V1-ndk",
