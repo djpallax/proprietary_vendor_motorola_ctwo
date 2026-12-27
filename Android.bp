@@ -1338,7 +1338,7 @@ cc_prebuilt_library_shared {
                 "libtinyalsa",
                 "libutils",
                 "libcutils",
-                "libsensorndkbridge",
+                "libsensorndkbridge_stock",
                 "libaudioroute",
                 "libgui_vendor",
                 "libc++",
