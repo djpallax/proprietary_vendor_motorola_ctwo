@@ -1838,7 +1838,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.security.keymint-service.strongbox-thales",
+    name: "android.hardware.security.keymint-service.strongbox-thales_ctwo",
+    stem: "android.hardware.security.keymint-service.strongbox-thales",
     owner: "motorola",
     target: {
         android_arm64: {

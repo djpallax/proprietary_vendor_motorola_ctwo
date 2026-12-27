@@ -212,7 +212,7 @@ PRODUCT_PACKAGES += \
     android.hardware.nfc-service-st \
     android.hardware.qorvo.uwb-service \
     android.hardware.secure_element-service.qti \
-    android.hardware.security.keymint-service.strongbox-thales \
+    android.hardware.security.keymint-service.strongbox-thales_ctwo \
     android.hardware.weaver-service.thales \
     vendor.qti.hardware.vibrator.service_ctwo
 
