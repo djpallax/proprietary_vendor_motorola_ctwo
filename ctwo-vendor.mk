@@ -85,8 +85,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/vendor/etc/hal_uuid_map_neu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hal_uuid_map_neu.xml \
     vendor/motorola/ctwo/proprietary/vendor/etc/hdr_tm_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hdr_tm_config.xml \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.secure_element-service.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element-service.qti.rc \
-    vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc \
-    vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.weaver-service.thales.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.weaver-service.thales.rc \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.security.keymint-service.strongbox-thales_ctwo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.strongbox-thales_ctwo.rc \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.weaver-service.thales_ctwo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.weaver-service.thales_ctwo.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/fingerprint-goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-goodix.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-st.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/libnfc-hal-st-uicc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st-uicc.conf \
