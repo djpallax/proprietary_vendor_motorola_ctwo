@@ -204,7 +204,7 @@ PRODUCT_PACKAGES += \
     WfcActivation \
     bttpi-saidl.xml \
     vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml \
-    vendor.qti.hardware.vibrator.service.xml \
+    vendor.qti.hardware.vibrator.service_ctwo.xml \
     STFlashTool \
     android.hardware.biometrics.fingerprint-service.goodix \
     android.hardware.bluetooth@1.1-service-qti \

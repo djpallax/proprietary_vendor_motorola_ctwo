@@ -13,7 +13,6 @@ soong_namespace {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.biometrics.common.util_ctwo",
-    stem: "android.hardware.biometrics.common.util",
     owner: "motorola",
     strip: {
         none: true,
@@ -21,7 +20,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.biometrics.common.util.so",
+                "proprietary/vendor/lib64/android.hardware.biometrics.common.util_ctwo.so",
             ],
             shared_libs: [
                 "libbase",
@@ -885,7 +884,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjc_keymint-thales_ctwo",
-    stem: "libjc_keymint-thales",
     owner: "motorola",
     strip: {
         none: true,
@@ -893,7 +891,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libjc_keymint-thales.so",
+                "proprietary/vendor/lib64/libjc_keymint-thales_ctwo.so",
             ],
             shared_libs: [
                 "android.hardware.security.keymint-V3-ndk",
@@ -925,7 +923,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjc_keymint_transport-thales_ctwo",
-    stem: "libjc_keymint_transport-thales",
     owner: "motorola",
     strip: {
         none: true,
@@ -933,7 +930,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libjc_keymint_transport-thales.so",
+                "proprietary/vendor/lib64/libjc_keymint_transport-thales_ctwo.so",
             ],
             shared_libs: [
                 "libbinder",
@@ -957,7 +954,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjc_weaver_transport_ctwo",
-    stem: "libjc_weaver_transport",
     owner: "motorola",
     strip: {
         none: true,
@@ -965,7 +961,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libjc_weaver_transport.so",
+                "proprietary/vendor/lib64/libjc_weaver_transport_ctwo.so",
             ],
             shared_libs: [
                 "android.hardware.secure_element-V1-ndk",
@@ -1044,7 +1040,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqtivibratoreffect_ctwo",
-    stem: "libqtivibratoreffect",
     owner: "motorola",
     strip: {
         none: true,
@@ -1052,7 +1047,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libqtivibratoreffect.so",
+                "proprietary/vendor/lib64/libqtivibratoreffect_ctwo.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1071,7 +1066,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqtivibratoreffectoffload_ctwo",
-    stem: "libqtivibratoreffectoffload",
     owner: "motorola",
     strip: {
         none: true,
@@ -1079,7 +1073,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libqtivibratoreffectoffload.so",
+                "proprietary/vendor/lib64/libqtivibratoreffectoffload_ctwo.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1384,7 +1378,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.btconfigstore@1.0_ctwo",
-    stem: "vendor.qti.hardware.btconfigstore@1.0",
     owner: "motorola",
     strip: {
         none: true,
@@ -1392,7 +1385,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.btconfigstore@1.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.btconfigstore@1.0_ctwo.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -1413,7 +1406,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.btconfigstore@2.0_ctwo",
-    stem: "vendor.qti.hardware.btconfigstore@2.0",
     owner: "motorola",
     strip: {
         none: true,
@@ -1421,7 +1413,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.btconfigstore@2.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.btconfigstore@2.0_ctwo.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -1595,9 +1587,9 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.hardware.vibrator.service.xml",
+    name: "vendor.qti.hardware.vibrator.service_ctwo.xml",
     owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service_ctwo.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -1813,12 +1805,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.security.keymint-service.strongbox-thales_ctwo",
-    stem: "android.hardware.security.keymint-service.strongbox-thales",
     owner: "motorola",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales",
+                "proprietary/vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales_ctwo",
             ],
             shared_libs: [
                 "android.hardware.security.keymint-V3-ndk",
@@ -1883,12 +1874,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.vibrator.service_ctwo",
-    stem: "vendor.qti.hardware.vibrator.service",
     owner: "motorola",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.hardware.vibrator.service",
+                "proprietary/vendor/bin/hw/vendor.qti.hardware.vibrator.service_ctwo",
             ],
             shared_libs: [
                 "libcutils",
