@@ -178,7 +178,7 @@ PRODUCT_PACKAGES += \
     libgf_hal \
     libjc_keymint-thales_ctwo \
     libjc_keymint_transport-thales_ctwo \
-    libjc_weaver_transport \
+    libjc_weaver_transport_ctwo \
     libnativecospatchkernel-thales \
     libnativecosupdateapi-thales \
     libqti_vndfwk_detect_vendor_ctwo \
