@@ -153,6 +153,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/vendor/lib64/camera/com.qti.tuned.mot_ctwo_s5kjns.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_ctwo_s5kjns.bin
 
 PRODUCT_PACKAGES += \
+    android.hardware.biometrics.common.util_ctwo \
     com.mot.eeprom.mot_gt24p128g_ov50h_eeprom \
     com.mot.eeprom.mot_gt24p128g_s5kjn1_eeprom \
     com.mot.eeprom.mot_gt24p128g_s5kjns_eeprom \
