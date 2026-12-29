@@ -242,6 +242,7 @@ PRODUCT_PACKAGES += \
     fingerprint.goodix.pineapple \
     libEseUtils \
     vendor.qti.hardware.bttpi-impl \
+    libGPMTEEC_vendor \
     libGPQeSE \
     libGPTEE_vendor \
     libaacvibrator \
