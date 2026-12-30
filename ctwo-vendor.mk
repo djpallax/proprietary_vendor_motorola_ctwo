@@ -11,12 +11,21 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/motorola/ctwo/proprietary/product/etc/default-permissions/default-permissions-com.google.android.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-com.google.android.euicc.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.adobe_scan.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.adobe_scan.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.content.ai.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.content.ai.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.ctwo.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.ctwo.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/privapp-permissions-com.google.android.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.google.android.euicc.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/privapp-permissions-com.google.android.wfcactivation.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.google.android.wfcactivation.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/permissions/privapp-permissions-com.motorola.camera3.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.camera3.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/privapp-permissions-com.motorola.entitlement.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.entitlement.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/privapp-permissions-com.oem.euiccpartnerapp.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.oem.euiccpartnerapp.xml \
     vendor/motorola/ctwo/proprietary/product/etc/sysconfig/com.motorola.entitlement.powersave.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/com.motorola.entitlement.powersave.xml \
+    vendor/motorola/ctwo/proprietary/product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera3.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera3.xml \
     vendor/motorola/ctwo/proprietary/product/etc/sysconfig/sysconfig-com.google.android.wfcactivation.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/sysconfig-com.google.android.wfcactivation.xml \
+    vendor/motorola/ctwo/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml \
+    vendor/motorola/ctwo/proprietary/system/etc/permissions/moto-core_services.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-core_services.xml \
+    vendor/motorola/ctwo/proprietary/system/etc/permissions/moto-settings.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-settings.xml \
     vendor/motorola/ctwo/proprietary/vendor/etc/Hapticsconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/Hapticsconfig.xml \
     vendor/motorola/ctwo/proprietary/vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/cliffs_mtp/MTP_cliffs_acdb_cal.acdb \
     vendor/motorola/ctwo/proprietary/vendor/etc/acdbdata/cliffs_mtp/MTP_cliffs_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/cliffs_mtp/MTP_cliffs_workspaceFileXml.qwsp \
@@ -272,10 +281,18 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.vibrator.impl \
+    vendor_lib_rfsa_adsp_nlc_so \
+    MotoSignatureApp \
+    MotCamera3AI \
     Entitlement \
     EuiccGoogle \
     EuiccPartnerApp \
+    MotCamera4 \
     WfcActivation \
+    MotorolaSettingsProvider \
+    com.motorola.motosignature \
+    moto-core_services \
+    moto-settings \
     bttpi-saidl.xml \
     vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml \
     vendor.qti.hardware.vibrator.service_ctwo.xml \
@@ -287,11 +304,9 @@ PRODUCT_PACKAGES += \
     android.hardware.secure_element-service.qti \
     android.hardware.security.keymint-service.strongbox-thales_ctwo \
     android.hardware.weaver-service.thales \
-    vendor.qti.hardware.vibrator.service_ctwo \
-    vendor_lib_rfsa_adsp_nlc_so
+    vendor.qti.hardware.vibrator.service_ctwo
+PRODUCT_PACKAGES += EuiccPartnerAppSwitchableOverlayCtwo
 
-PRODUCT_PACKAGES += \
-    EuiccPartnerAppSwitchableOverlayCtwo
 
 PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/product/etc/CarrierSettings/carrier_list.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/carrier_list.pb \
