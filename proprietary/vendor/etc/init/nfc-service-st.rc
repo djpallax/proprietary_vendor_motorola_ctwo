@@ -1,10 +1,10 @@
-on property:init.svc.vendor.stflashtool=stopped && property:ro.vendor.hw.nfc=st
+on property:init.svc.vendor.stflashtool=stopped && property:vendor.nfc.fw_status=success && property:ro.vendor.hw.nfc=st
     start st_nfc_aidl_service
 
-on property:init.svc.vendor.stflashtool=stopped && property:ro.vendor.hw.nfc=ese_st
+on property:init.svc.vendor.stflashtool=stopped && property:vendor.nfc.fw_status=success && property:ro.vendor.hw.nfc=ese_st
     start st_nfc_aidl_service
 
-on property:init.svc.vendor.stflashtool=stopped && property:ro.vendor.hw.nfc=esim_st
+on property:init.svc.vendor.stflashtool=stopped && property:vendor.nfc.fw_status=success && property:ro.vendor.hw.nfc=esim_st
     start st_nfc_aidl_service
 
 service st_nfc_aidl_service /vendor/bin/hw/android.hardware.nfc-service-st
@@ -16,5 +16,5 @@ service st_nfc_aidl_service /vendor/bin/hw/android.hardware.nfc-service-st
 on property:vendor.ese.nfc.disable=1
     stop st_nfc_aidl_service
 
-on property:vendor.ese.nfc.disable=0
+on property:vendor.ese.nfc.disable=0 && property:vendor.nfc.fw_status=success && property:init.svc.vendor.stflashtool=stopped
     start st_nfc_aidl_service
