@@ -1988,3 +1988,11 @@ prebuilt_overlay {
     product_specific: true,
 }
 
+prebuilt_rfsa {
+    name: "vendor_lib_rfsa_adsp_nlc_so",
+    filename: "nlc.so",
+    owner: "motorola",
+    src: "proprietary/vendor/lib/rfsa/adsp/nlc.so",
+    relative_install_path: "adsp",
+    soc_specific: true,
+}

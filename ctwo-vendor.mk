@@ -287,7 +287,8 @@ PRODUCT_PACKAGES += \
     android.hardware.secure_element-service.qti \
     android.hardware.security.keymint-service.strongbox-thales_ctwo \
     android.hardware.weaver-service.thales \
-    vendor.qti.hardware.vibrator.service_ctwo
+    vendor.qti.hardware.vibrator.service_ctwo \
+    vendor_lib_rfsa_adsp_nlc_so
 
 PRODUCT_PACKAGES += \
     EuiccPartnerAppSwitchableOverlayCtwo
