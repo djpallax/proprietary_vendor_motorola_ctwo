@@ -189,7 +189,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/vendor/etc/sensors/config/sns_wrist_pedo.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_wrist_pedo.json \
     vendor/motorola/ctwo/proprietary/vendor/etc/sensors/config/stk3bfx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/stk3bfx_0.json \
     vendor/motorola/ctwo/proprietary/vendor/etc/sensors/config/tcs3408.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/tcs3408.json \
-    vendor/motorola/ctwo/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/motorola/ctwo/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
     vendor/motorola/ctwo/proprietary/vendor/etc/st54l_conf_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_ds.txt \
     vendor/motorola/ctwo/proprietary/vendor/etc/st54l_conf_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_ss.txt \
